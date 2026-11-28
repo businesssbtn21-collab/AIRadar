@@ -1,5 +1,69 @@
 [
   {
+    "id": "github-100x-engineer-skill",
+    "name": "100x",
+    "provider": "DeadInternetStudios",
+    "category": "other",
+    "summary": "Claude Code・Cursor・Codex に足す無料のスキル。頼んだ作業を小さく分けて確かめ、別のAIにも点検させて報告書にまとめる。夜通し動かす使い方もある。Node.js 22以上が必要で、時間とAIの利用枠をかなり使う。MIT ライセンス。",
+    "changeNote": "AIの開発作業を分けて点検させるスキル",
+    "kind": "new",
+    "expectationScore": 68,
+    "attentionScore": 55,
+    "date": "2026-11-23T11:06:07Z",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "professions": [
+      "engineer"
+    ],
+    "tools": [
+      "100x",
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ]
+  },
+  {
+    "id": "github-sprite-stacking",
+    "name": "sprite-stacking",
+    "provider": "danielwh2",
+    "category": "other",
+    "summary": "ドット絵を上・横・前・後ろの4方向から描いて渡すと、くるくる回せる疑似3Dのスプライトに変えるスキル。Claude Code や Codex などで使える。Python 3 と Node.js 22.20以上が必要で、MIT ライセンス。",
+    "changeNote": "ドット絵4面から回せる疑似3Dを作る",
+    "kind": "new",
+    "expectationScore": 64,
+    "attentionScore": 50,
+    "date": "2026-11-20T14:32:43Z",
+    "url": "https://github.com/danielwh2/sprite-stacking",
+    "professions": [
+      "designer",
+      "engineer"
+    ],
+    "tools": [
+      "sprite-stacking",
+      "Claude Code",
+      "Codex"
+    ]
+  },
+  {
+    "id": "google-photos-holiday-2026",
+    "name": "Google フォトの年末向け新機能",
+    "provider": "Google",
+    "category": "design",
+    "summary": "Google フォトに、行事のハイライトアルバム作り、12種類のカード用テンプレート、共有アルバムの人やペットでの絞り込み、アルバムを上に固定できるコレクション画面などが加わった。写真入りの本やマグカップの注文もできる。",
+    "changeNote": "ハイライト作成やカード用テンプレートが追加",
+    "kind": "update",
+    "expectationScore": 50,
+    "attentionScore": 45,
+    "date": "2026-11-23T17:00:00Z",
+    "url": "https://blog.google/products-and-platforms/products/photos/google-photo-tools-holiday-season-2026/",
+    "professions": [
+      "all"
+    ],
+    "tools": [
+      "Google フォト",
+      "Gemini"
+    ]
+  },
+  {
     "id": "github-opengame",
     "name": "OpenGame",
     "provider": "nexu-io",
