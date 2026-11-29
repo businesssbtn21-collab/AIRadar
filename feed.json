@@ -1,5 +1,69 @@
 [
   {
+    "id": "propagate-ai-site-agent",
+    "name": "プロパゲートAI",
+    "provider": "プロパゲート",
+    "category": "agent",
+    "summary": "目標(問い合わせ増・採用・ブランディングなど)を決めると、サイトのデータを見て直すべき点を優先順に提案するAI。変更後の見た目を先に確認でき、30日前後の数字の比べも見られる。分析・提案・プレビューは無料。",
+    "changeNote": "サイト改善を提案するAIが無料公開",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 40,
+    "date": "2026-11-29T05:00:00Z",
+    "url": "https://prtimes.jp/main/html/rd/p/000000059.000063744.html",
+    "professions": [
+      "marketer",
+      "founder",
+      "sales"
+    ],
+    "tools": [
+      "プロパゲートAI"
+    ]
+  },
+  {
+    "id": "shinka-web-site-builder",
+    "name": "進化Web",
+    "provider": "AI進化テック",
+    "category": "design",
+    "summary": "事業の内容や好みの雰囲気を文章で伝えると、ホームページやLP(1枚のページ)を数分で作るAIサービス。チャットで直せる。無料で3サイトまで作れ、公開は1か月無料。続けるなら月3,300円(税込)。",
+    "changeNote": "文章からホームページを作るAIが開始",
+    "kind": "new",
+    "expectationScore": 58,
+    "attentionScore": 40,
+    "date": "2026-11-28T06:09:00Z",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000195001.html",
+    "professions": [
+      "founder",
+      "marketer",
+      "sales"
+    ],
+    "tools": [
+      "進化Web"
+    ]
+  },
+  {
+    "id": "github-clipy",
+    "name": "Clipy",
+    "provider": "clipy-recorder",
+    "category": "other",
+    "summary": "画面とカメラと声を録ると、共有リンクと文字起こし・見どころ・画面写真をまとめて作る無料の録画ツール。まとめはAIが読みやすい形式で、Claude Code でも使える。文字起こしは自分のPC内で動く。Apache 2.0 ライセンス。",
+    "changeNote": "AIにも読ませられる画面録画ツール",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 55,
+    "date": "2026-11-22T00:00:00Z",
+    "url": "https://github.com/clipy-recorder/clipy",
+    "professions": [
+      "engineer",
+      "marketer",
+      "sales"
+    ],
+    "tools": [
+      "Clipy",
+      "Claude Code"
+    ]
+  },
+  {
     "id": "github-100x-engineer-skill",
     "name": "100x",
     "provider": "DeadInternetStudios",
