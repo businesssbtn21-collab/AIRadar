@@ -1,5 +1,26 @@
 [
   {
+    "id": "mistral-multimodal-embed",
+    "name": "Mistral Multimodal Embed",
+    "provider": "Mistral AI",
+    "category": "other",
+    "summary": "画像・動画・多言語の文章を同じ「ものさし」で数値にして、似たものを探せるようにする公開モデル(約12億パラメータ)。社内の画像や動画の検索づくりに使える。自社環境でも動かせる。Apache 2.0 ライセンス。",
+    "changeNote": "画像・動画・文章をまとめて探せるモデル",
+    "kind": "new",
+    "expectationScore": 60,
+    "attentionScore": 45,
+    "date": "2026-11-30T09:00:00Z",
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "Mistral",
+      "Hugging Face"
+    ]
+  },
+  {
     "id": "propagate-ai-site-agent",
     "name": "プロパゲートAI",
     "provider": "プロパゲート",
