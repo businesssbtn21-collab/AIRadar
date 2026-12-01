@@ -1,5 +1,50 @@
 [
   {
+    "id": "knowledge-suite-plus-local-mcp",
+    "name": "Knowledge Suite PLUS ローカルMCP",
+    "provider": "ブルーテック",
+    "category": "pluginSkill",
+    "summary": "営業支援ツールの顧客・案件・日報・名刺のデータを、Claudeのデスクトップアプリへの指示だけで探したり更新したりできる。商談前の履歴まとめや日報づくりに使える。Windows版が先で、Mac版は12月10日予定。",
+    "changeNote": "営業データをClaudeから扱える連携が開始",
+    "kind": "new",
+    "expectationScore": 60,
+    "attentionScore": 40,
+    "date": "2026-11-30T05:00:00Z",
+    "url": "https://prtimes.jp/main/html/rd/p/000000364.000018045.html",
+    "professions": [
+      "sales",
+      "founder"
+    ],
+    "tools": [
+      "Knowledge Suite PLUS",
+      "Claude",
+      "MCP"
+    ]
+  },
+  {
+    "id": "gomumari-kanri-daicho-agent",
+    "name": "管理台帳(業務AIエージェント)",
+    "provider": "ゴムマリ",
+    "category": "agent",
+    "summary": "基幹システムの出力やExcelなどをそのまま読み取って台帳に反映し、期限切れや在庫不足の行をメールやTeamsで知らせるAI。判断できない項目は推測せず担当者に戻す。初期50万円〜、月10万円〜。",
+    "changeNote": "台帳の更新と期限の見張りをするAIが開始",
+    "kind": "new",
+    "expectationScore": 55,
+    "attentionScore": 35,
+    "date": "2026-12-01T03:00:00Z",
+    "url": "https://prtimes.jp/main/html/rd/p/000000117.000185093.html",
+    "professions": [
+      "backOffice",
+      "founder"
+    ],
+    "tools": [
+      "管理台帳",
+      "Excel",
+      "Notion",
+      "kintone"
+    ]
+  },
+  {
     "id": "mistral-multimodal-embed",
     "name": "Mistral Multimodal Embed",
     "provider": "Mistral AI",
