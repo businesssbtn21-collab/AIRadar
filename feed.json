@@ -1,5 +1,71 @@
 [
   {
+    "id": "gemini-4-live",
+    "name": "Gemini 4 Live / Live Translate",
+    "provider": "Google",
+    "category": "audioMusic",
+    "summary": "声で話しかけると約0.4秒で返事をする会話AIと、70以上の言語を同時通訳するAI。Geminiアプリや検索のライブ機能で順次使え、翻訳はGoogle翻訳アプリやMeetでも使える。開発者向けには試験提供。",
+    "changeNote": "声で会話・同時通訳するGemini 4の新モデル",
+    "kind": "new",
+    "expectationScore": 74,
+    "attentionScore": 62,
+    "date": "2026-12-02T16:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "professions": [
+      "all",
+      "sales",
+      "engineer"
+    ],
+    "tools": [
+      "Gemini",
+      "Google翻訳",
+      "Google Meet",
+      "Google AI Studio"
+    ]
+  },
+  {
+    "id": "amazon-ergo",
+    "name": "Amazon Ergo",
+    "provider": "Amazon",
+    "category": "coding",
+    "summary": "Amazonが重みを公開した、ソフトウェア開発や業務エージェント向けのAIモデル。Amazon Bedrockですぐ使え、自社の環境でも動かせる。入力100万トークン1ドル、出力3ドル。一定規模以上の再販には別契約が必要。",
+    "changeNote": "Amazonが開発向けの公開モデルを発表",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 58,
+    "date": "2026-12-01T16:00:00Z",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "Amazon Bedrock",
+      "Hugging Face"
+    ]
+  },
+  {
+    "id": "github-llm-asm",
+    "name": "llm.asm",
+    "provider": "alesha-pro",
+    "category": "other",
+    "summary": "AIを動かす仕組みを、すき間ほど小さなプログラム(数十KB)で書き直した実験集。小型AIの推論、起動するだけのOS、AIの学習まで入っている。研究・学習向けで、一般の業務用ではない。MIT ライセンス。",
+    "changeNote": "極小サイズでAIを動かす実験集",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 68,
+    "date": "2026-11-25T00:00:00Z",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "llm.asm",
+      "Qwen"
+    ]
+  },
+  {
     "id": "knowledge-suite-plus-local-mcp",
     "name": "Knowledge Suite PLUS ローカルMCP",
     "provider": "ブルーテック",
