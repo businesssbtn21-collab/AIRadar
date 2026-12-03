@@ -1,5 +1,71 @@
 [
   {
+    "id": "gemini-api-mid-conversation-instructions",
+    "name": "会話の途中で指示を変える機能(Gemini API)",
+    "provider": "Google",
+    "category": "coding",
+    "summary": "Gemini APIで、会話の途中でAIへの指示や使わせる道具を差し替えられる機能が試験提供に。過去のやり取りの読み込み済み分を使い回せるので、費用を抑えられる。Gemini 4の各モデルで使える。",
+    "changeNote": "会話の途中でAIへの指示を差し替え可能に",
+    "kind": "update",
+    "expectationScore": 55,
+    "attentionScore": 45,
+    "date": "2026-12-03T00:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "professions": [
+      "engineer"
+    ],
+    "tools": [
+      "Gemini API",
+      "Google AI Studio"
+    ]
+  },
+  {
+    "id": "medgemma-2",
+    "name": "MedGemma 2",
+    "provider": "Google",
+    "category": "other",
+    "summary": "Googleが公開した医療向けの無料のAIモデル。診察記録の参照や、医学論文を引用した回答づくりを助ける。パソコン向けと、スマホなど端末内で動く小型版がある。医師が確認しながら使う開発者向け。",
+    "changeNote": "Googleが医療向けの公開モデルを発表",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 50,
+    "date": "2026-12-03T00:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "MedGemma",
+      "Gemma",
+      "Hugging Face",
+      "Ollama"
+    ]
+  },
+  {
+    "id": "github-forma",
+    "name": "Forma",
+    "provider": "wrong-nebula",
+    "category": "repository",
+    "summary": "AIに立体(3D)モデルを作らせるための、とても小さな道具。Blenderの代わりに、箱を削る・穴を開けるなどの指示で形を作り、画像や3Dプリント用のファイルに書き出せる。MCPにも対応。開発者向け。",
+    "changeNote": "AI向けの超軽量な3Dモデル作成ツール",
+    "kind": "new",
+    "expectationScore": 68,
+    "attentionScore": 68,
+    "date": "2026-12-02T00:00:00Z",
+    "url": "https://github.com/wrong-nebula/forma",
+    "professions": [
+      "engineer",
+      "designer"
+    ],
+    "tools": [
+      "Forma",
+      "Blender",
+      "MCP",
+      "Claude Code"
+    ]
+  },
+  {
     "id": "gemini-4-live",
     "name": "Gemini 4 Live / Live Translate",
     "provider": "Google",
