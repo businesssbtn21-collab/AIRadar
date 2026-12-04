@@ -1,5 +1,71 @@
 [
   {
+    "id": "qwen4-35b-a3b",
+    "name": "Qwen4-35B-A3B",
+    "provider": "Alibaba",
+    "category": "chat",
+    "summary": "アリババの公開AIモデル。文章・画像・動画を読め、一度に100万トークンの長い資料も扱える。重みは誰でも使える形(Apache-2.0)で配られ、自分のパソコンやサーバーで動かせる。",
+    "changeNote": "画像・動画も読める公開モデル、長文100万トークン",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 55,
+    "date": "2026-12-04T00:00:00Z",
+    "url": "https://huggingface.co/blog/qwen4",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "Qwen",
+      "Hugging Face",
+      "Ollama"
+    ]
+  },
+  {
+    "id": "mai-transcribe-2-5",
+    "name": "MAI-Transcribe-2.5",
+    "provider": "Microsoft",
+    "category": "audioMusic",
+    "summary": "マイクロソフトの文字起こしAI。65言語に対応し、専門用語など最大1万語を覚えさせて精度を上げられる。料金は音声1時間あたり0.10ドル。現在は公開プレビューで、Azureなどから使える。",
+    "changeNote": "65言語対応の文字起こしAI、1時間約0.1ドル",
+    "kind": "new",
+    "expectationScore": 58,
+    "attentionScore": 45,
+    "date": "2026-12-03T00:00:00Z",
+    "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+    "professions": [
+      "backOffice",
+      "sales",
+      "engineer"
+    ],
+    "tools": [
+      "Azure Speech",
+      "Microsoft Foundry",
+      "OpenRouter"
+    ]
+  },
+  {
+    "id": "fish-audio-s3-pro",
+    "name": "Fish Audio S3 Pro",
+    "provider": "Fish Audio",
+    "category": "audioMusic",
+    "summary": "文章を声に変える読み上げAIの新しい主力モデル。電話対応や音声エージェント向けに作られている。Fish Audioのアプリやサイト、APIですぐ使え、無料版も用意されている。",
+    "changeNote": "音声エージェント向けの読み上げAI、無料版あり",
+    "kind": "new",
+    "expectationScore": 55,
+    "attentionScore": 40,
+    "date": "2026-12-02T00:00:00Z",
+    "url": "https://fish.audio/blog/fish-audio-s3-pro/",
+    "professions": [
+      "videoCreator",
+      "sales",
+      "engineer"
+    ],
+    "tools": [
+      "Fish Audio"
+    ]
+  },
+  {
     "id": "gemini-api-mid-conversation-instructions",
     "name": "会話の途中で指示を変える機能(Gemini API)",
     "provider": "Google",
