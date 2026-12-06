@@ -1,5 +1,70 @@
 [
   {
+    "id": "chronos-3",
+    "name": "Chronos-3",
+    "provider": "Amazon",
+    "category": "dataAnalysis",
+    "summary": "アマゾンの需要予測などに使える時系列AI。数字の履歴だけでなく、祝日や予定されたイベントなどの説明文を添えて予測を調整できる。重みは公開(Apache-2.0)で、自分の環境で動かせる。",
+    "changeNote": "文章で補足できる時系列予測AI、重み公開",
+    "kind": "new",
+    "expectationScore": 55,
+    "attentionScore": 42,
+    "date": "2026-12-04T00:00:00Z",
+    "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "professions": [
+      "engineer",
+      "backOffice",
+      "student"
+    ],
+    "tools": [
+      "Chronos",
+      "Hugging Face"
+    ]
+  },
+  {
+    "id": "molmo-3",
+    "name": "Molmo 3",
+    "provider": "Ai2",
+    "category": "chat",
+    "summary": "Ai2の公開AIモデル(4Bと8B)。画像や動画を読み、物の奥行きや向き、物の位置を言葉で指定して見つけ出すことなどが得意。重みと学習データがHugging Faceで公開され、試せるデモもある。",
+    "changeNote": "物の位置や奥行きを読める画像AI、重み公開",
+    "kind": "new",
+    "expectationScore": 52,
+    "attentionScore": 40,
+    "date": "2026-12-03T00:00:00Z",
+    "url": "https://allenai.org/blog/molmo3",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "Molmo",
+      "Hugging Face",
+      "vLLM"
+    ]
+  },
+  {
+    "id": "github-freehand",
+    "name": "FreeHand",
+    "provider": "microsoft",
+    "category": "other",
+    "summary": "マイクロソフトが公開した、ターミナルで動くコーディングAIの道具。短い指示とコマンド実行だけを渡し、進め方はAIに任せる作り。MITライセンス。安全のため、守られた環境(コンテナなど)で使うよう案内されている。",
+    "changeNote": "Microsoft製の軽いコーディングAI(MIT)",
+    "kind": "new",
+    "expectationScore": 68,
+    "attentionScore": 58,
+    "date": "2026-11-17T00:00:00Z",
+    "url": "https://github.com/microsoft/FreeHand",
+    "professions": [
+      "engineer"
+    ],
+    "tools": [
+      "FreeHand",
+      "Claude Code",
+      "Codex"
+    ]
+  },
+  {
     "id": "qwen4-35b-a3b",
     "name": "Qwen4-35B-A3B",
     "provider": "Alibaba",
