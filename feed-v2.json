@@ -1,5 +1,47 @@
 [
   {
+    "id": "minimax-m4",
+    "name": "MiniMax M4",
+    "provider": "MiniMax",
+    "category": "chat",
+    "summary": "中国MiniMaxの新しい主力AIモデル。画像も読め、一度に100万トークンの長い資料を扱える。APIと有料プランで提供中。重みの公開は安全確認のあと数週間以内とされ、まだ公開されていない。",
+    "changeNote": "100万トークン対応の新主力モデル、API提供開始",
+    "kind": "new",
+    "expectationScore": 60,
+    "attentionScore": 55,
+    "date": "2026-12-03T00:00:00Z",
+    "url": "https://minimax.io/blog/m4",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "MiniMax M4",
+      "MiniMax Code"
+    ]
+  },
+  {
+    "id": "github-game-anything",
+    "name": "Game-Anything",
+    "provider": "HKUDS",
+    "category": "repository",
+    "summary": "学びたいことをAIで遊べるゲームに変える無料の道具。アルゴリズムなどの題材を、選んで結果を確かめるゲームで学べる。自分用のゲームも作れる。Node.js 20.10以上とPython 3.10以上が必要で、MITライセンス。",
+    "changeNote": "学びたいことをゲームにするAI道具",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 58,
+    "date": "2026-12-06T00:00:00Z",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "professions": [
+      "student",
+      "engineer"
+    ],
+    "tools": [
+      "Game-Anything",
+      "Claude Code"
+    ]
+  },
+  {
     "id": "chronos-3",
     "name": "Chronos-3",
     "provider": "Amazon",
