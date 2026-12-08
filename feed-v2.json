@@ -1,5 +1,52 @@
 [
   {
+    "id": "nano-banana-3",
+    "name": "Nano Banana 3",
+    "provider": "Google",
+    "category": "imageGeneration",
+    "summary": "Googleの新しい画像生成モデル。画像の中の物を1つだけ選んで直したり、画像を背景・物・文字の層に分けて編集できる。背景透明の画像も作れる。GeminiアプリやGoogle検索などで順次提供。",
+    "changeNote": "物ごと・層ごとに編集できる新画像モデル",
+    "kind": "new",
+    "expectationScore": 86,
+    "attentionScore": 85,
+    "date": "2026-12-08T00:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "professions": [
+      "designer",
+      "marketer",
+      "videoCreator",
+      "writer"
+    ],
+    "tools": [
+      "Nano Banana",
+      "Gemini",
+      "Google Flow"
+    ]
+  },
+  {
+    "id": "github-sculta",
+    "name": "sculta",
+    "provider": "wrong-nebula",
+    "category": "repository",
+    "summary": "AIに3Dの部品を作らせるための、とても軽い道具。指示を並べて形を作り、3Dプリント用などのファイルに書き出せる。MCPに対応し、npxで試せる。GPL-3.0ライセンス。開発者向け。",
+    "changeNote": "AI向けの超軽量な3Dモデル作成エンジン",
+    "kind": "new",
+    "expectationScore": 70,
+    "attentionScore": 82,
+    "date": "2026-12-02T00:00:00Z",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "professions": [
+      "engineer",
+      "designer"
+    ],
+    "tools": [
+      "sculta",
+      "Blender",
+      "MCP",
+      "Claude Code"
+    ]
+  },
+  {
     "id": "minimax-m4",
     "name": "MiniMax M4",
     "provider": "MiniMax",
