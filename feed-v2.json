@@ -1,5 +1,76 @@
 [
   {
+    "id": "gemini-agent-business-expansion",
+    "name": "Geminiエージェント(企業向け・世界展開)",
+    "provider": "Google",
+    "category": "agent",
+    "summary": "1つの入力欄で、質問への回答・資料作成・画像づくり・コード作成までこなすGoogleのエージェントが、企業向けに世界で順次使えるようになった。Gmailや Slack、Salesforce などとつなげられる。",
+    "changeNote": "企業向けGeminiエージェントを世界展開",
+    "kind": "update",
+    "expectationScore": 78,
+    "attentionScore": 75,
+    "date": "2026-12-09T00:00:00Z",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "professions": [
+      "backOffice",
+      "sales",
+      "founder",
+      "engineer"
+    ],
+    "tools": [
+      "Gemini",
+      "Google Workspace",
+      "Gmail",
+      "Slack"
+    ]
+  },
+  {
+    "id": "pomelli-promo-videos",
+    "name": "Pomelli の販促動画づくり",
+    "provider": "Google Labs",
+    "category": "videoGeneration",
+    "summary": "GoogleのAIマーケティングツールPomelliが、写真から縦型の販促動画を作れるようになった。スマホの動画から見どころをつないだり、静止画を短い動画にもできる。実験機能で英語のみ、無料、18歳以上。",
+    "changeNote": "写真や動画から販促動画を作れる",
+    "kind": "update",
+    "expectationScore": 68,
+    "attentionScore": 55,
+    "date": "2026-12-07T00:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+    "professions": [
+      "marketer",
+      "founder",
+      "videoCreator",
+      "sales"
+    ],
+    "tools": [
+      "Pomelli",
+      "Google Labs"
+    ]
+  },
+  {
+    "id": "github-rust-blender-mcp",
+    "name": "rust-blender-mcp",
+    "provider": "EL4CTEO",
+    "category": "repository",
+    "summary": "AIに3DソフトBlenderを操作させるための道具。モデリングや材質、アニメーション、書き出しなど21の操作を備え、変更は1回で元に戻せる。Blender 4.2以上が必要で、Apache-2.0ライセンス。",
+    "changeNote": "AIがBlenderを安全に操作するMCP",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 52,
+    "date": "2026-12-03T00:00:00Z",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "professions": [
+      "designer",
+      "engineer",
+      "videoCreator"
+    ],
+    "tools": [
+      "Blender",
+      "MCP",
+      "Claude Code"
+    ]
+  },
+  {
     "id": "nano-banana-3",
     "name": "Nano Banana 3",
     "provider": "Google",
