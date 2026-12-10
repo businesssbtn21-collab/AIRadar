@@ -1,5 +1,76 @@
 [
   {
+    "id": "gemini-transcribe-1",
+    "name": "Gemini Transcribe 1",
+    "provider": "Google",
+    "category": "audioMusic",
+    "summary": "Googleの新しい文字起こしモデル。最長8時間の録音を文字にでき、93言語に対応。話者を8人まで分けたり、専門用語を1,000語まで登録できる。Gemini APIとGeminiアプリで使える。",
+    "changeNote": "8時間の録音も文字起こしできる",
+    "kind": "new",
+    "expectationScore": 72,
+    "attentionScore": 60,
+    "date": "2026-12-10T17:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "professions": [
+      "writer",
+      "backOffice",
+      "sales",
+      "student"
+    ],
+    "tools": [
+      "Gemini",
+      "Google AI Studio",
+      "YouTube"
+    ]
+  },
+  {
+    "id": "gemini-chrome-skills-update",
+    "name": "Chrome のGeminiスキル強化",
+    "provider": "Google",
+    "category": "agent",
+    "summary": "ChromeのGeminiで、保存した「スキル」に資料ファイルを添えたり、会話しながら作ったりできるようになった。見ているページに合うスキルをGeminiが自動で使う設定もある。パソコン版Chromeで提供。",
+    "changeNote": "スキルに資料添付・自動利用が可能に",
+    "kind": "update",
+    "expectationScore": 66,
+    "attentionScore": 55,
+    "date": "2026-12-10T18:00:00Z",
+    "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+    "professions": [
+      "backOffice",
+      "marketer",
+      "sales",
+      "founder"
+    ],
+    "tools": [
+      "Gemini",
+      "Chrome"
+    ]
+  },
+  {
+    "id": "gemini-connected-apps-dec",
+    "name": "Gemini の連携アプリ追加",
+    "provider": "Google",
+    "category": "agent",
+    "summary": "Geminiから使える連携アプリが増えた。any.doの予定管理、ReadAIの会議の要約、GoDaddyのドメイン確認、Realtor.comの住宅検索などを、@で呼び出して頼める。順次提供中。",
+    "changeNote": "any.doやReadAIなどをGeminiから利用",
+    "kind": "update",
+    "expectationScore": 58,
+    "attentionScore": 45,
+    "date": "2026-12-10T17:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "professions": [
+      "backOffice",
+      "founder",
+      "sales"
+    ],
+    "tools": [
+      "Gemini",
+      "any.do",
+      "ReadAI",
+      "GoDaddy"
+    ]
+  },
+  {
     "id": "gemini-agent-business-expansion",
     "name": "Geminiエージェント(企業向け・世界展開)",
     "provider": "Google",
