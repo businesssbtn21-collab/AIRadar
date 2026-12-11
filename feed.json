@@ -1,5 +1,72 @@
 [
   {
+    "id": "search-live-visual-responses",
+    "name": "Search Live の画面表示",
+    "provider": "Google",
+    "category": "search",
+    "summary": "Googleアプリの音声会話「Search Live」で、話しながら画面に要点やリンクが表示されるようになった。手順の説明、比較、近くの店の一覧などが見やすい。AIモードの対応地域と言語で世界的に提供。",
+    "changeNote": "音声で聞くと答えが画面にも出る",
+    "kind": "update",
+    "expectationScore": 60,
+    "attentionScore": 50,
+    "date": "2026-12-10T17:00:00Z",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "professions": [
+      "all"
+    ],
+    "tools": [
+      "Google 検索",
+      "Gemini",
+      "Google アプリ"
+    ]
+  },
+  {
+    "id": "google-ai-ultra-coding-agents",
+    "name": "Google AI Ultra のコーディングAI連携",
+    "provider": "Google",
+    "category": "coding",
+    "summary": "Google AI Ultraの加入者が、OpenCodeやOpenClawなど外部のコーディングAIでGeminiを別枠で使えるようになった。2027年1月9日までの試験提供。個人のGmailアカウントのみ対象で、Workspaceは対象外。",
+    "changeNote": "外部のコーディングAIでGemini利用枠",
+    "kind": "update",
+    "expectationScore": 58,
+    "attentionScore": 48,
+    "date": "2026-12-09T22:30:00Z",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "professions": [
+      "engineer"
+    ],
+    "tools": [
+      "Gemini",
+      "Google AI Ultra",
+      "OpenCode",
+      "OpenClaw"
+    ]
+  },
+  {
+    "id": "github-mrnote",
+    "name": "MRNote",
+    "provider": "mrnote-ai",
+    "category": "other",
+    "summary": "ノート、ホワイトボード、表計算、文書、スライドなどをまとめた公開のAI作業スペース。AIから文書や表を作らせるMCPも付く。AGPL-3.0で、AI機能などは有料の別サービス側。1,800以上の星。",
+    "changeNote": "ノートと文書編集を束ねるAI作業場",
+    "kind": "new",
+    "expectationScore": 64,
+    "attentionScore": 55,
+    "date": "2026-12-02T00:00:00Z",
+    "url": "https://github.com/mrnote-ai/MRNote",
+    "professions": [
+      "founder",
+      "backOffice",
+      "student"
+    ],
+    "tools": [
+      "MRNote",
+      "MCP",
+      "Claude",
+      "Cursor"
+    ]
+  },
+  {
     "id": "gemini-transcribe-1",
     "name": "Gemini Transcribe 1",
     "provider": "Google",
