@@ -1,5 +1,95 @@
 [
   {
+    "id": "github-sleepytoken",
+    "name": "sleepytoken",
+    "provider": "erkamyaman",
+    "category": "repository",
+    "summary": "寝ている間に、使い切れていないAIの利用枠でアイデアを形にする公開ツール。メモやTODO、GitHubの課題から候補を選び、入れてあるコーディングAIに作らせて、朝に結果の報告を出す。MIT。1,000以上の星。",
+    "changeNote": "余った利用枠で夜のうちに試作",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 55,
+    "date": "2026-12-08T00:00:00Z",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "professions": [
+      "engineer",
+      "founder"
+    ],
+    "tools": [
+      "sleepytoken",
+      "Claude Code",
+      "Codex",
+      "Gemini CLI"
+    ]
+  },
+  {
+    "id": "github-nanolize",
+    "name": "nanolize",
+    "provider": "NVlabs",
+    "category": "repository",
+    "summary": "公開されているコードを、動きを保ったまま半分ほどの量に書き直させるツール。作業はコーディングAIが別のブランチで行い、手元のコードは変わらない。Python 3.11以上が必要。Apache-2.0。1,000以上の星。",
+    "changeNote": "コードを半分に書き直すAIツール",
+    "kind": "new",
+    "expectationScore": 64,
+    "attentionScore": 55,
+    "date": "2026-12-04T00:00:00Z",
+    "url": "https://github.com/NVlabs/nanolize",
+    "professions": [
+      "engineer"
+    ],
+    "tools": [
+      "nanolize",
+      "Claude Code",
+      "Codex",
+      "Gemini CLI"
+    ]
+  },
+  {
+    "id": "synthid-detector-c2pa",
+    "name": "SynthID Detector の更新",
+    "provider": "Google",
+    "category": "other",
+    "summary": "AI生成かどうかを調べる Google の SynthID Detector が、画像・動画・音声の来歴情報(C2PA)にも対応した。OpenAI や NVIDIA など他社の透かしも確認できる。画像向けの Verify AI API も一般提供になった。",
+    "changeNote": "AI生成の判定に来歴情報も対応",
+    "kind": "update",
+    "expectationScore": 55,
+    "attentionScore": 45,
+    "date": "2026-12-10T17:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "professions": [
+      "marketer",
+      "writer",
+      "designer"
+    ],
+    "tools": [
+      "SynthID Detector",
+      "Google Cloud",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "gemini-notebook-quality-speed",
+    "name": "Gemini Notebook の回答改善",
+    "provider": "Google",
+    "category": "chat",
+    "summary": "Gemini Notebook のチャットが Gemini 4 で強化された。誤った回答が大きく減り、出典の表示が増え、表計算の集計も安定した。複雑な質問は3割以上速くなった。Webの検索はオフにもできる。Google AI の契約者向けに順次提供。",
+    "changeNote": "資料への質問で誤りが減り速くなった",
+    "kind": "update",
+    "expectationScore": 62,
+    "attentionScore": 50,
+    "date": "2026-12-09T23:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+    "professions": [
+      "student",
+      "backOffice",
+      "writer"
+    ],
+    "tools": [
+      "Gemini Notebook",
+      "Gemini"
+    ]
+  },
+  {
     "id": "search-live-visual-responses",
     "name": "Search Live の画面表示",
     "provider": "Google",
