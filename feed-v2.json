@@ -1,5 +1,115 @@
 [
   {
+    "id": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "provider": "OpenAI",
+    "category": "chat",
+    "summary": "OpenAI の新しい主力モデル。動きや音を直接理解できるようになり、コーディングでは既存のコードの作法に沿って書く力が上がった。1つの依頼を何時間も続けて任せる使い方もできる。ChatGPT と Codex の有料プランで順次提供。",
+    "changeNote": "音と動画を直接理解、長時間の作業にも対応",
+    "kind": "update",
+    "expectationScore": 84,
+    "attentionScore": 85,
+    "date": "2026-12-11T17:00:00Z",
+    "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+    "professions": [
+      "all"
+    ],
+    "tools": [
+      "ChatGPT",
+      "GPT",
+      "Codex"
+    ]
+  },
+  {
+    "id": "flux-3-1-video",
+    "name": "FLUX 3.1 Video",
+    "provider": "Black Forest Labs",
+    "category": "videoGeneration",
+    "summary": "画像・動画・音声を組み合わせて、音つきの動画を作れる動画生成AI。登場人物や商品を複数のカットで同じ見た目に保てる。動画の編集や試着の表現にも対応。開発者向けのAPIで利用できる。",
+    "changeNote": "複数の素材から音つき動画を作る",
+    "kind": "new",
+    "expectationScore": 72,
+    "attentionScore": 65,
+    "date": "2026-12-09T00:00:00Z",
+    "url": "https://bfl.ai/blog/flux-3-1-video",
+    "professions": [
+      "videoCreator",
+      "marketer",
+      "designer"
+    ],
+    "tools": [
+      "FLUX",
+      "FLUX 3 Video"
+    ]
+  },
+  {
+    "id": "muse-ember-1-1",
+    "name": "Muse Ember 1.1",
+    "provider": "Meta",
+    "category": "chat",
+    "summary": "Meta の軽くて安い AI モデルの更新。作業あたりの費用がおよそ半分になり、長い資料を読んでも費用が増えにくい。大きなモデルが計画し、こちらが細かい作業を受け持つ使い方に向く。12月15日まで無料。",
+    "changeNote": "費用が約半分になり長文に強く",
+    "kind": "update",
+    "expectationScore": 60,
+    "attentionScore": 50,
+    "date": "2026-12-08T00:00:00Z",
+    "url": "https://research.meta.ai/blog/muse-ember-1-1",
+    "professions": [
+      "engineer"
+    ],
+    "tools": [
+      "Muse",
+      "Meta AI"
+    ]
+  },
+  {
+    "id": "github-ai-studio-skill",
+    "name": "ai-studio-skill",
+    "provider": "scrolltide",
+    "category": "repository",
+    "summary": "スクロールに合わせて動くホームページを作らせる、Claude 用の無料スキル。9種類のひな形から選び、内容とブランドに合わせて仕上げ、画面の確認までする。Claude Code などで使える。手順部分はMIT。1,000以上の星。",
+    "changeNote": "動くホームページを作る無料スキル",
+    "kind": "new",
+    "expectationScore": 68,
+    "attentionScore": 55,
+    "date": "2026-11-23T15:23:25Z",
+    "url": "https://github.com/scrolltide/ai-studio-skill",
+    "professions": [
+      "designer",
+      "marketer",
+      "founder"
+    ],
+    "tools": [
+      "ai-studio-skill",
+      "Claude Code",
+      "Claude"
+    ]
+  },
+  {
+    "id": "github-clara",
+    "name": "clara",
+    "provider": "sherwinvishesh",
+    "category": "repository",
+    "summary": "コーディングAIと一緒に進める開発チーム向けの、課題管理ツール。ボードはリポジトリ内のMarkdownファイルで、サーバーもアカウントも要らない。AIが課題を受け取って作業し、人が確認する流れを作れる。Node.js 22以上が必要。Apache-2.0。1,000以上の星。",
+    "changeNote": "AIに課題を任せる管理ボード",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 55,
+    "date": "2026-11-26T23:46:06Z",
+    "url": "https://github.com/sherwinvishesh/clara",
+    "professions": [
+      "engineer",
+      "founder"
+    ],
+    "tools": [
+      "clara",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "MCP"
+    ]
+  },
+  {
     "id": "github-sleepytoken",
     "name": "sleepytoken",
     "provider": "erkamyaman",
