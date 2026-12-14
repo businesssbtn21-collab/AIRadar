@@ -1,5 +1,71 @@
 [
   {
+    "id": "gemini-live-agent-upgrade",
+    "name": "Gemini Live の大型更新",
+    "provider": "Google",
+    "category": "agent",
+    "summary": "Gemini Live が、話しながら複数の頼みごとを同時に進められるようになった。カメラや画面で見せたものを表やメモにまとめ、通話を切ったあとも作業を続けて完了を通知する。Android と iOS で世界向けに順次、無料で提供。",
+    "changeNote": "話しながら同時に作業、切った後も続行",
+    "kind": "update",
+    "expectationScore": 78,
+    "attentionScore": 78,
+    "date": "2026-12-14T17:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "professions": [
+      "all"
+    ],
+    "tools": [
+      "Gemini",
+      "Gemini Live",
+      "Google Workspace"
+    ]
+  },
+  {
+    "id": "cohere-transcribe-2",
+    "name": "Cohere Transcribe 2",
+    "provider": "Cohere",
+    "category": "audioMusic",
+    "summary": "Cohere の公開型の文字起こしAIの新版。誤りが減り、単語ごとの時刻や言語の自動判定に対応した。パソコンでも動く小型の Nano 版も同時に登場。開発者向け。",
+    "changeNote": "文字起こしの精度向上と小型版を公開",
+    "kind": "update",
+    "expectationScore": 62,
+    "attentionScore": 55,
+    "date": "2026-12-07T00:00:00Z",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "professions": [
+      "engineer",
+      "writer"
+    ],
+    "tools": [
+      "Cohere Transcribe",
+      "Hugging Face"
+    ]
+  },
+  {
+    "id": "github-inkworks-skill",
+    "name": "inkworks-skill",
+    "provider": "Moh4696",
+    "category": "repository",
+    "summary": "「エンジンのしくみ」などを、設計図のような動く3Dページにして作らせる無料スキル。一時停止やコマ送り、視点の回転ができる説明ページになる。Claude Code や Codex などで使える。MIT。1,000以上の星。",
+    "changeNote": "しくみを見せる動く3Dページを作るスキル",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 55,
+    "date": "2026-11-25T09:26:33Z",
+    "url": "https://github.com/Moh4696/inkworks-skill",
+    "professions": [
+      "designer",
+      "engineer",
+      "writer"
+    ],
+    "tools": [
+      "inkworks-skill",
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ]
+  },
+  {
     "id": "gpt-6-3-astra",
     "name": "GPT-6.3 Astra",
     "provider": "OpenAI",
