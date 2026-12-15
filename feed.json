@@ -1,5 +1,96 @@
 [
   {
+    "id": "gemini-decision-2",
+    "name": "Gemini Decision 2",
+    "provider": "Google",
+    "category": "dataAnalysis",
+    "summary": "文章・画像・音声・動画・PDFを見て「はい/いいえ」や選択式の質問に答え、各答えの確からしさを数字で返す判定専用のAI。前の版より速く、長い資料も扱える。Google AI Studio で無料枠から試せる。開発者向け。",
+    "changeNote": "判定専用AIの新版、速度が向上",
+    "kind": "update",
+    "expectationScore": 60,
+    "attentionScore": 50,
+    "date": "2026-12-15T17:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "professions": [
+      "engineer",
+      "backOffice"
+    ],
+    "tools": [
+      "Gemini",
+      "Gemini Decisions API",
+      "Google AI Studio"
+    ]
+  },
+  {
+    "id": "google-flow-creative-agent",
+    "name": "Flow の動画づくりエージェント",
+    "provider": "Google",
+    "category": "videoGeneration",
+    "summary": "Google Flow で、チャットで頼むだけで最長60秒の動画を企画から作れる助手。カット割り、ナレーション、音楽、ロゴの動きまで任せ、一部だけ直すこともできる。まずは Google AI Ultra 加入者のパソコン版で先行提供。",
+    "changeNote": "チャットで60秒動画を企画から制作",
+    "kind": "new",
+    "expectationScore": 68,
+    "attentionScore": 62,
+    "date": "2026-12-15T18:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "professions": [
+      "videoCreator",
+      "marketer",
+      "designer"
+    ],
+    "tools": [
+      "Google Flow",
+      "Gemini",
+      "Lyria",
+      "Google AI Ultra"
+    ]
+  },
+  {
+    "id": "lyria-4",
+    "name": "Lyria 4",
+    "provider": "Google",
+    "category": "audioMusic",
+    "summary": "Google の音楽づくりAIの新版。鼻歌や自分の演奏を聞かせて曲の元にでき、楽器ごとの差し替えや、1か所だけの手直しもできる。最長5分の曲に対応。Google Flow Music で利用でき、生成した曲には見えない透かしが入る。",
+    "changeNote": "鼻歌から曲づくり、部分の手直しも",
+    "kind": "update",
+    "expectationScore": 72,
+    "attentionScore": 68,
+    "date": "2026-12-15T18:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+    "professions": [
+      "videoCreator",
+      "marketer",
+      "designer"
+    ],
+    "tools": [
+      "Lyria",
+      "Google Flow Music",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "gemini-agent-everyday",
+    "name": "Gemini の新エージェント",
+    "provider": "Google",
+    "category": "agent",
+    "summary": "Gemini アプリの「エージェント」で、予定の登録やメールの返信案、商品や価格の調べものを1つの会話で任せられる。毎朝の要点まとめや、請求書の未払いなどの知らせも届く。米国・カナダ・豪州・韓国で順次、無料で提供。",
+    "changeNote": "日々の用事を任せる新エージェント",
+    "kind": "new",
+    "expectationScore": 76,
+    "attentionScore": 74,
+    "date": "2026-12-14T17:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "professions": [
+      "all"
+    ],
+    "tools": [
+      "Gemini",
+      "Google Calendar",
+      "Gmail",
+      "Google Pay"
+    ]
+  },
+  {
     "id": "gemini-live-agent-upgrade",
     "name": "Gemini Live の大型更新",
     "provider": "Google",
