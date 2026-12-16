@@ -1,5 +1,51 @@
 [
   {
+    "id": "gemini-live-duplex-1",
+    "name": "Gemini Live 1 / Live Duplex 1",
+    "provider": "Google",
+    "category": "audioMusic",
+    "summary": "音声や映像で会話するAIの新モデル。Live 1 は70以上の言語に対応し、Gemini アプリのモバイル版で順次提供。Duplex 1 は見て・聞いて・話すを同時にこなし、会話に割り込める。開発者は Google AI Studio で試せる。",
+    "changeNote": "見ながら話せる会話AIが2種登場",
+    "kind": "new",
+    "expectationScore": 74,
+    "attentionScore": 66,
+    "date": "2026-12-16T20:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "professions": [
+      "engineer",
+      "sales",
+      "founder"
+    ],
+    "tools": [
+      "Gemini Live",
+      "Gemini",
+      "Google AI Studio",
+      "Gemini API"
+    ]
+  },
+  {
+    "id": "gemini-notebook-immersive-audio",
+    "name": "Gemini Notebook の没入型音声解説",
+    "provider": "Google",
+    "category": "audioMusic",
+    "summary": "Gemini Notebook の「音声解説」に、音楽や効果音、複数の話し手、言語やなまりを加えられる新形式(ベータ)。語彙メモから語学レッスン、授業ノートから記録番組風の音声も作れる。数週間かけて順次提供。18歳以上。",
+    "changeNote": "音楽や効果音つきの音声解説が作れる",
+    "kind": "update",
+    "expectationScore": 62,
+    "attentionScore": 55,
+    "date": "2026-12-16T17:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+    "professions": [
+      "student",
+      "writer",
+      "marketer"
+    ],
+    "tools": [
+      "Gemini Notebook",
+      "Gemini"
+    ]
+  },
+  {
     "id": "gemini-decision-2",
     "name": "Gemini Decision 2",
     "provider": "Google",
