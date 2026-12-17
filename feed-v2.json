@@ -1,5 +1,73 @@
 [
   {
+    "id": "pixverse-v7",
+    "name": "PixVerse V7",
+    "provider": "PixVerse",
+    "category": "videoGeneration",
+    "summary": "文章や画像から動画を作るAIの新版。最長60秒(ベータ)の動画を、音つきで一度に作れる。秒単位で場面や動きを指定でき、最大2K画質。Web・アプリ・APIで使える。速さと費用は他社より優れるとしているが、数字は会社の発表。",
+    "changeNote": "最長60秒・音つきの動画AIが登場",
+    "kind": "new",
+    "expectationScore": 70,
+    "attentionScore": 62,
+    "date": "2026-12-15T09:00:00Z",
+    "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+    "professions": [
+      "videoCreator",
+      "marketer",
+      "designer"
+    ],
+    "tools": [
+      "PixVerse"
+    ]
+  },
+  {
+    "id": "elevenlabs-dubbing-v2-5",
+    "name": "Eleven Dubbing v2.5",
+    "provider": "ElevenLabs",
+    "category": "audioMusic",
+    "summary": "動画や音声を90以上の言語に吹き替えるAIの新版。話し手の感情を保ち、歌も楽器はそのままに歌声だけ別の言語にできる。誤訳や吹き替え漏れが減ったとしている(会社の評価)。ElevenCreative と API で使える。",
+    "changeNote": "歌も吹き替えできる翻訳AIの新版",
+    "kind": "update",
+    "expectationScore": 66,
+    "attentionScore": 55,
+    "date": "2026-12-15T09:00:00Z",
+    "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+    "professions": [
+      "videoCreator",
+      "marketer",
+      "founder"
+    ],
+    "tools": [
+      "ElevenLabs",
+      "ElevenCreative",
+      "ElevenMusic"
+    ]
+  },
+  {
+    "id": "github-explainer-video",
+    "name": "explainer-video",
+    "provider": "doorlessai",
+    "category": "repository",
+    "summary": "解説動画を作るための132種類のひな形集。有名な解説チャンネル風の見た目をコードで再現し、1080pのMP4を自分のパソコンで書き出せる。Claude Code や Cursor などから入れて使う。有料のAPIキーは不要。MITライセンス。",
+    "changeNote": "解説動画の型132種を手元で作れる",
+    "kind": "new",
+    "expectationScore": 70,
+    "attentionScore": 56,
+    "date": "2026-12-06T00:00:00Z",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "professions": [
+      "videoCreator",
+      "marketer",
+      "engineer"
+    ],
+    "tools": [
+      "explainer-video",
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ]
+  },
+  {
     "id": "gemini-live-duplex-1",
     "name": "Gemini Live 1 / Live Duplex 1",
     "provider": "Google",
