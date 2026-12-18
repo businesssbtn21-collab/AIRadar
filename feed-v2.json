@@ -1,5 +1,75 @@
 [
   {
+    "id": "mistral-5-nano-flash",
+    "name": "Mistral 5 Nano / Flash",
+    "provider": "Mistral AI",
+    "category": "chat",
+    "summary": "Mistral の新しいAIモデル2種のプレビュー。Flash は高い性能とプログラミング向け、Nano は低コストで大量の処理向け。モデルは公開されており、OpenRouter や Mistral の基盤から使える。性能の数字は会社の発表。",
+    "changeNote": "公開モデルの新世代 Nano と Flash",
+    "kind": "new",
+    "expectationScore": 68,
+    "attentionScore": 58,
+    "date": "2026-12-17T09:00:00Z",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "professions": [
+      "engineer",
+      "founder"
+    ],
+    "tools": [
+      "Mistral",
+      "Mistral Vibe",
+      "OpenRouter"
+    ]
+  },
+  {
+    "id": "meta-muse-image-video-2",
+    "name": "Muse Image 2 / Muse Video 2",
+    "provider": "Meta",
+    "category": "videoGeneration",
+    "summary": "Meta の画像・動画づくりAIの新版。Video 2 は音つきで最長30秒の動画を作り、続きを足したり、途中の場面だけ直したりできる。Image 2 は人物や商品の写りが自然になった。Muse・Meta AI・Instagram などで使え、開発者向けAPIもある。",
+    "changeNote": "音つき30秒動画と画像の新版",
+    "kind": "update",
+    "expectationScore": 72,
+    "attentionScore": 64,
+    "date": "2026-12-16T09:00:00Z",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "professions": [
+      "videoCreator",
+      "marketer",
+      "designer"
+    ],
+    "tools": [
+      "Muse",
+      "Meta AI",
+      "Instagram",
+      "Edits"
+    ]
+  },
+  {
+    "id": "github-opentv",
+    "name": "OpenTV",
+    "provider": "nexu-io",
+    "category": "repository",
+    "summary": "ショートドラマやモーションコミックを作る、公開のツール。台本から場面の絵、動画、口の動き合わせ、仕上げまで一つの画面で進められ、200以上のひな形つき。Claude Code や Codex から操作もできる。使うには各社AIの鍵が要る。Apache-2.0。",
+    "changeNote": "ショートドラマを作る公開ツール",
+    "kind": "new",
+    "expectationScore": 68,
+    "attentionScore": 52,
+    "date": "2026-12-14T00:00:00Z",
+    "url": "https://github.com/nexu-io/opentv",
+    "professions": [
+      "videoCreator",
+      "marketer",
+      "founder"
+    ],
+    "tools": [
+      "OpenTV",
+      "Claude Code",
+      "Codex",
+      "MCP"
+    ]
+  },
+  {
     "id": "pixverse-v7",
     "name": "PixVerse V7",
     "provider": "PixVerse",
