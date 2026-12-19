@@ -1,5 +1,95 @@
 [
   {
+    "id": "gemini-helium",
+    "name": "Gemini Helium",
+    "provider": "Google",
+    "category": "chat",
+    "summary": "Google の新しいAIモデル。速さと低コストを重視し、大量の処理や、複数の作業を同時に進める用途に向く。Gemini アプリでは無料でも、内容に合えば自動で使われる。開発者向けにはAPIでも提供。性能の比較は会社の発表。",
+    "changeNote": "速くて低コストの新モデル",
+    "kind": "new",
+    "expectationScore": 74,
+    "attentionScore": 62,
+    "date": "2026-12-18T09:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "professions": [
+      "engineer",
+      "founder",
+      "all"
+    ],
+    "tools": [
+      "Gemini",
+      "Gemini API",
+      "Google AI Studio",
+      "Antigravity"
+    ]
+  },
+  {
+    "id": "gpt-live-1-2",
+    "name": "GPT-Live-1.2",
+    "provider": "OpenAI",
+    "category": "chat",
+    "summary": "ChatGPT の音声会話の新版。話しながらカメラや画面共有の映像も見てくれるので、修理の手順案内や看板・メニューの翻訳に使える。新しい声も追加。映像機能は有料プランのスマホ版、無料は映像なし。APIでも使える。",
+    "changeNote": "音声会話に映像を見る力が追加",
+    "kind": "update",
+    "expectationScore": 74,
+    "attentionScore": 66,
+    "date": "2026-12-18T09:00:00Z",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "professions": [
+      "all"
+    ],
+    "tools": [
+      "ChatGPT",
+      "Codex",
+      "GPT"
+    ]
+  },
+  {
+    "id": "sakana-code-fugu-max-v2",
+    "name": "Sakana Code / Fugu Max v2",
+    "provider": "Sakana AI",
+    "category": "coding",
+    "summary": "Sakana AI が公開した、プログラムや文書、表計算も扱えるAIアシスタント。複数のAIモデルから作業ごとに最適なものを選んで使う。Mac のアプリと、Mac・Linux 向けのコマンド版があり、本体は公開(Apache-2.0)。Windows は未対応。",
+    "changeNote": "複数AIを使い分ける作業アシスタント",
+    "kind": "new",
+    "expectationScore": 64,
+    "attentionScore": 50,
+    "date": "2026-12-15T09:00:00Z",
+    "url": "https://sakana.ai/sakana-code-release/",
+    "professions": [
+      "engineer",
+      "founder"
+    ],
+    "tools": [
+      "Sakana Code",
+      "Fugu",
+      "Claude Code",
+      "Codex"
+    ]
+  },
+  {
+    "id": "github-omega",
+    "name": "Omega",
+    "provider": "future-agi",
+    "category": "repository",
+    "summary": "長い時間かけて動くAIエージェントや、そのチームを作るための公開ツール。作業の分担、止まっても続きから再開、定期実行、記憶の保存ができる。Mac・Linuxで動かし、各社AIの鍵が要る。Apache-2.0。性能の数字は作者の自己計測。",
+    "changeNote": "長く動くAIエージェントを作る公開ツール",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 55,
+    "date": "2026-12-10T07:24:56Z",
+    "url": "https://github.com/future-agi/omega",
+    "professions": [
+      "engineer",
+      "founder"
+    ],
+    "tools": [
+      "Omega",
+      "MCP",
+      "Claude Code"
+    ]
+  },
+  {
     "id": "mistral-5-nano-flash",
     "name": "Mistral 5 Nano / Flash",
     "provider": "Mistral AI",
