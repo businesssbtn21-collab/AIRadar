@@ -1,5 +1,74 @@
 [
   {
+    "id": "muse-glimmer-1-5",
+    "name": "Muse Glimmer 1.5",
+    "provider": "Meta",
+    "category": "coding",
+    "summary": "Meta が公開した、自分のパソコンで動かせるAIモデルの新版。プログラム作成や、作業を任せる使い方に強く、画像や動画も読める。Apache-2.0 で公開。大きなメモリのGPUか、メモリ32GB以上のMacが目安。性能の数字は Meta の自己計測。",
+    "changeNote": "手元のPCで動く高性能モデル",
+    "kind": "update",
+    "expectationScore": 68,
+    "attentionScore": 60,
+    "date": "2026-12-18T09:00:00Z",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "Muse",
+      "Meta AI",
+      "Hugging Face",
+      "llama.cpp"
+    ]
+  },
+  {
+    "id": "muse-realtime-voice-api",
+    "name": "Muse Realtime Voice",
+    "provider": "Meta",
+    "category": "audioMusic",
+    "summary": "Meta の音声会話モデルを、開発者がAPIで使えるようになった。話し相手をしながら、調べものや作業は裏で別のAIに任せられる。声は200種以上で、料金は1分あたり約0.02ドル。アプリ開発者向けで、一般の利用者向けではない。",
+    "changeNote": "音声会話AIが開発者向けに提供開始",
+    "kind": "new",
+    "expectationScore": 55,
+    "attentionScore": 48,
+    "date": "2026-12-17T09:00:00Z",
+    "url": "https://research.meta.ai/blog/muse-realtime-voice",
+    "professions": [
+      "engineer",
+      "founder"
+    ],
+    "tools": [
+      "Muse",
+      "Meta AI",
+      "LiveKit",
+      "Pipecat"
+    ]
+  },
+  {
+    "id": "google-finance-ios",
+    "name": "Google Finance(iPhone版)",
+    "provider": "Google",
+    "category": "dataAnalysis",
+    "summary": "株や投資信託の値動きを見られる Google Finance が、iPhone アプリになった。保有銘柄をまとめて管理でき、値動きの理由や決算の内容をAIが説明してくれる。無料で、iOS 26 以降が必要。AIの答えは出典を確かめて使いたい。",
+    "changeNote": "AIで相場を読めるiPhoneアプリ",
+    "kind": "new",
+    "expectationScore": 58,
+    "attentionScore": 52,
+    "date": "2026-12-17T09:00:00Z",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "professions": [
+      "founder",
+      "backOffice",
+      "all"
+    ],
+    "tools": [
+      "Google Finance",
+      "Gemini",
+      "iPhone"
+    ]
+  },
+  {
     "id": "gemini-helium",
     "name": "Gemini Helium",
     "provider": "Google",
