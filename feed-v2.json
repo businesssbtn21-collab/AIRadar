@@ -1,5 +1,27 @@
 [
   {
+    "id": "claude-opus-5-6-sonnet-5-6",
+    "name": "Claude Opus 5.6 / Sonnet 5.6",
+    "provider": "Anthropic",
+    "category": "chat",
+    "summary": "Anthropic のAI「Claude」の新版。Opus 5.6 は資料を丁寧に読み、図表や画面デザインなど見た目の理解も強くなった。Sonnet 5.6 は日常の作業が安定し、無料でも使える。料金は前の版と同じ。Claude Code でも使える。",
+    "changeNote": "Claudeの新版。無料でも使える",
+    "kind": "update",
+    "expectationScore": 78,
+    "attentionScore": 75,
+    "date": "2026-12-21T09:00:00Z",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6",
+    "professions": [
+      "all",
+      "engineer",
+      "designer"
+    ],
+    "tools": [
+      "Claude",
+      "Claude Code"
+    ]
+  },
+  {
     "id": "muse-glimmer-1-5",
     "name": "Muse Glimmer 1.5",
     "provider": "Meta",
