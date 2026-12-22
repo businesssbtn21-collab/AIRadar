@@ -1,5 +1,50 @@
 [
   {
+    "id": "seedance-2-6",
+    "name": "Seedance 2.6",
+    "provider": "ByteDance",
+    "category": "videoGeneration",
+    "summary": "ByteDance の動画生成AIの新版。通常版と軽い Flash 版がある。動きの安定、指示への忠実さ、場面間のつながりが良くなり、動画の編集や延長も強化。まずCapCutで提供予定で、APIは順次。性能や提供範囲は会社の発表。",
+    "changeNote": "編集・延長に強い動画AIの新版",
+    "kind": "update",
+    "expectationScore": 68,
+    "attentionScore": 60,
+    "date": "2026-12-16T09:00:00Z",
+    "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+    "professions": [
+      "videoCreator",
+      "marketer",
+      "designer"
+    ],
+    "tools": [
+      "Seedance",
+      "CapCut"
+    ]
+  },
+  {
+    "id": "github-blender-anything",
+    "name": "Blender Anything",
+    "provider": "TiElixir",
+    "category": "other",
+    "summary": "スマホで撮った部屋や場所の動画から、AIエージェントが大きさを測り、3Dソフト Blender に実寸で作り直す公開ツール。測れた物と推測の物を区別して示す。Claude Code のプラグインとして使い、Blender 5 と Python が要る。MIT。",
+    "changeNote": "動画から実寸の3Dシーンを作る公開ツール",
+    "kind": "new",
+    "expectationScore": 64,
+    "attentionScore": 52,
+    "date": "2026-12-16T00:00:00Z",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "professions": [
+      "designer",
+      "videoCreator",
+      "engineer"
+    ],
+    "tools": [
+      "Blender Anything",
+      "Blender",
+      "Claude Code"
+    ]
+  },
+  {
     "id": "claude-opus-5-6-sonnet-5-6",
     "name": "Claude Opus 5.6 / Sonnet 5.6",
     "provider": "Anthropic",
