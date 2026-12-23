@@ -1,5 +1,26 @@
 [
   {
+    "id": "inkling-interaction-preview",
+    "name": "Inkling Interaction",
+    "provider": "Thinking Machines Lab",
+    "category": "chat",
+    "summary": "声・映像・画面共有を使い、話を聞きながら同時に見て、話して、裏で作業も進められるAI。米国の18歳以上は無料の試用ページで試せる(1日15回、各6分まで)。開発者向けAPIは一部の企業のみで、順番待ちの受付中。",
+    "changeNote": "話しながら作業もできる会話AIの試用版",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 62,
+    "date": "2026-12-17T09:00:00Z",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "professions": [
+      "all",
+      "engineer",
+      "founder"
+    ],
+    "tools": [
+      "Inkling Interaction"
+    ]
+  },
+  {
     "id": "seedance-2-6",
     "name": "Seedance 2.6",
     "provider": "ByteDance",
