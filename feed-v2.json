@@ -1,5 +1,97 @@
 [
   {
+    "id": "kimi-k3-2-flash",
+    "name": "Kimi K3.2 Flash",
+    "provider": "Moonshot AI",
+    "category": "chat",
+    "summary": "中国の Moonshot AI が出した、速さと安さを重視した小型版の Kimi。画像や動画も読め、とても長い資料も一度に扱える。いまは Kimi のアプリやサイトで使え、API は近日公開。",
+    "changeNote": "速くて安い小型 Kimi が登場",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 58,
+    "date": "2026-12-22T09:00:00Z",
+    "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work",
+    "professions": [
+      "engineer",
+      "student",
+      "all"
+    ],
+    "tools": [
+      "Kimi",
+      "Kimi Code"
+    ]
+  },
+  {
+    "id": "voxtral-3-1",
+    "name": "Voxtral 3.1",
+    "provider": "Mistral AI",
+    "category": "audioMusic",
+    "summary": "Mistral の音声AIの新版。文字起こし(54言語)、ライブ向けの文字起こし、声のクローンもできる読み上げの4種類が公開試験中。会議の記録や音声アシスタント作りに使える。",
+    "changeNote": "文字起こしと読み上げの音声AI新版",
+    "kind": "update",
+    "expectationScore": 66,
+    "attentionScore": 55,
+    "date": "2026-12-21T09:00:00Z",
+    "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+    "professions": [
+      "engineer",
+      "videoCreator",
+      "backOffice",
+      "writer"
+    ],
+    "tools": [
+      "Voxtral",
+      "Mistral"
+    ]
+  },
+  {
+    "id": "github-freefall",
+    "name": "freefall",
+    "provider": "walidboulanouar",
+    "category": "repository",
+    "summary": "声と画面を AI に見せて、パソコンのマウスやキーボードを代わりに動かしてもらう公開ツール。メッセージ送信や支払いの前には確認が入る。API キーか Ollama が要り、Mac は Apple シリコン。MIT。",
+    "changeNote": "声でパソコンを操作させる公開ツール",
+    "kind": "new",
+    "expectationScore": 68,
+    "attentionScore": 85,
+    "date": "2026-12-15T00:03:35Z",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "professions": [
+      "engineer",
+      "founder",
+      "backOffice"
+    ],
+    "tools": [
+      "freefall",
+      "Ollama",
+      "Claude",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "github-bob",
+    "name": "bob",
+    "provider": "Bndrwe",
+    "category": "repository",
+    "summary": "AI エージェントが短いスクリプトで3Dモデルを作り、光を当てて画像にできる小さな公開ツール。立体として破綻していないか自動で点検し、多くの形式で書き出せる。MCP 対応。MIT。",
+    "changeNote": "AIが3Dモデルを作る軽量ツール",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 66,
+    "date": "2026-12-18T20:56:48Z",
+    "url": "https://github.com/Bndrwe/bob",
+    "professions": [
+      "designer",
+      "engineer",
+      "videoCreator"
+    ],
+    "tools": [
+      "bob",
+      "MCP",
+      "Blender"
+    ]
+  },
+  {
     "id": "inkling-interaction-preview",
     "name": "Inkling Interaction",
     "provider": "Thinking Machines Lab",
