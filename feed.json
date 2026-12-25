@@ -1,5 +1,73 @@
 [
   {
+    "id": "nemotron-labs-cascade-3",
+    "name": "Nemotron-Labs Cascade-3",
+    "provider": "NVIDIA",
+    "category": "coding",
+    "summary": "NVIDIA が公開した、プログラミング作業向けの軽量なAI。全体は300億規模だが実際に動く部分は30億で、手元のパソコンでも動かしやすい。重みは Hugging Face で公開。詳しい論文は後日の予定。",
+    "changeNote": "手元で動く軽量なコーディングAI",
+    "kind": "new",
+    "expectationScore": 60,
+    "attentionScore": 55,
+    "date": "2026-12-18T09:00:00Z",
+    "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "Nemotron",
+      "Claude Code"
+    ]
+  },
+  {
+    "id": "intellect-4",
+    "name": "INTELLECT-4",
+    "provider": "Prime Intellect",
+    "category": "agent",
+    "summary": "Prime Intellect が重みを公開したAI。全体は2840億規模で、長い作業を自分で進めるエージェント用途に作られ、特にコード作成や端末操作に強い。100万字級の長い資料も扱える。性能は会社の自己申告。",
+    "changeNote": "長い作業向けの公開AIモデル",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 58,
+    "date": "2026-12-18T09:00:00Z",
+    "url": "https://letsdatascience.com/news/prime-intellect-releases-intellect-4-an-open-284b-agentic-mo-087f6b2c",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "INTELLECT-4",
+      "Prime Agent",
+      "OpenRouter"
+    ]
+  },
+  {
+    "id": "github-deskdive",
+    "name": "DeskDive",
+    "provider": "lymvista",
+    "category": "other",
+    "summary": "AIにパソコンの画面を見せ、マウスやキーボードを代わりに動かしてもらう公開ツール。Windows・Mac・Linux 対応。人が操作すると自動で止まり、重要な操作は手元の確認が要る。Ollama でも動く。MIT/Apache-2.0。",
+    "changeNote": "AIにパソコン操作を任せる公開ツール",
+    "kind": "new",
+    "expectationScore": 68,
+    "attentionScore": 75,
+    "date": "2026-12-15T09:45:49Z",
+    "url": "https://github.com/lymvista/DeskDive",
+    "professions": [
+      "engineer",
+      "founder",
+      "backOffice"
+    ],
+    "tools": [
+      "DeskDive",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Ollama"
+    ]
+  },
+  {
     "id": "kimi-k3-2-flash",
     "name": "Kimi K3.2 Flash",
     "provider": "Moonshot AI",
