@@ -1,5 +1,28 @@
 [
   {
+    "id": "tencent-hy4-1-flash",
+    "name": "Tencent Hy4.1 Flash",
+    "provider": "Tencent",
+    "category": "chat",
+    "summary": "Tencent が重みを公開した軽量版のAI。資料づくり(スライド・文書・表計算)や画面づくり、パソコン操作の作業が前の版より得意になった。画像も読め、とても長い資料も扱える。性能は会社の自己申告。",
+    "changeNote": "資料づくりに強くなった公開AI",
+    "kind": "update",
+    "expectationScore": 62,
+    "attentionScore": 55,
+    "date": "2026-12-24T09:00:00Z",
+    "url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "professions": [
+      "engineer",
+      "backOffice",
+      "student"
+    ],
+    "tools": [
+      "Tencent Hy",
+      "WorkBuddy",
+      "Hugging Face"
+    ]
+  },
+  {
     "id": "nemotron-labs-cascade-3",
     "name": "Nemotron-Labs Cascade-3",
     "provider": "NVIDIA",
