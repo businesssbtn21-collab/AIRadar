@@ -1,5 +1,72 @@
 [
   {
+    "id": "ling-3-3-flash",
+    "name": "Ling-3.3-flash",
+    "provider": "Ant Group (inclusionAI)",
+    "category": "chat",
+    "summary": "Ant Group が重みを公開したAI。全体は5600億規模で、実際に動く部分は250億。画像や動画も読め、100万字級の長い資料も扱える。MIT。性能は会社の自己申告で、手元で動かすには大きな計算機が要る。",
+    "changeNote": "画像も読める大型の公開AI",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 55,
+    "date": "2026-12-25T09:00:00Z",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "Ling",
+      "Hugging Face",
+      "vLLM"
+    ]
+  },
+  {
+    "id": "github-blood-browser",
+    "name": "Blood Browser",
+    "provider": "context-dot-dev",
+    "category": "other",
+    "summary": "Chromium を使わない軽量な画面なしブラウザ。ページを読み込んで文章や画像・PDFにして返す。MCP 対応でAIから使える。まだ初期段階で安全点検は未実施のため、重要な情報のあるパソコンでは注意。MIT。",
+    "changeNote": "AIが使える軽量ブラウザ",
+    "kind": "new",
+    "expectationScore": 64,
+    "attentionScore": 60,
+    "date": "2026-12-25T22:36:33Z",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "professions": [
+      "engineer"
+    ],
+    "tools": [
+      "Blood Browser",
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ]
+  },
+  {
+    "id": "github-paywall-expert",
+    "name": "paywall-expert",
+    "provider": "adaptyteam",
+    "category": "other",
+    "summary": "購読アプリの料金画面や値上げを、数字で判断する Claude Code 用スキル。A/Bテストの結果判定や値上げの損益分岐、App Store の審査で引っかかりそうな点の指摘もできる。Python が必要。MIT。",
+    "changeNote": "料金画面の判断を助けるスキル",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 52,
+    "date": "2026-12-24T01:17:11Z",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "professions": [
+      "founder",
+      "marketer",
+      "engineer"
+    ],
+    "tools": [
+      "paywall-expert",
+      "Claude Code"
+    ]
+  },
+  {
     "id": "tencent-hy4-1-flash",
     "name": "Tencent Hy4.1 Flash",
     "provider": "Tencent",
