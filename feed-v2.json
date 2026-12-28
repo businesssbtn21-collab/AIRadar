@@ -1,5 +1,69 @@
 [
   {
+    "id": "vapi-sapien",
+    "name": "Vapi Sapien",
+    "provider": "Vapi",
+    "category": "agent",
+    "summary": "電話で話す音声AI向けに Vapi が作った自社のAI。応答の始まりまで中央値で約0.24秒と速く、他より15%以上安いと会社は説明。Vapi の設定画面から選ぶだけで使える。数字は会社の自己申告。",
+    "changeNote": "電話AI向けの速い自社モデル",
+    "kind": "new",
+    "expectationScore": 60,
+    "attentionScore": 42,
+    "date": "2026-12-15T09:00:00Z",
+    "url": "https://vapi.ai/blog/introducing-vapi-sapien",
+    "professions": [
+      "engineer",
+      "sales",
+      "founder"
+    ],
+    "tools": [
+      "Vapi",
+      "Sapien"
+    ]
+  },
+  {
+    "id": "fish-audio-realtime1-mini",
+    "name": "Fish Audio Realtime1-Mini",
+    "provider": "Fish Audio",
+    "category": "audioMusic",
+    "summary": "聞きながら考えて話せる、電話向け音声AIの土台。重みを公開しており、画面上で試すこともできる。話し終わりの判定も一緒に使う。ライセンスは Fish Audio Community License で、使う前に条件の確認が必要。",
+    "changeNote": "重みを公開した音声エージェント",
+    "kind": "new",
+    "expectationScore": 58,
+    "attentionScore": 42,
+    "date": "2026-12-14T09:00:00Z",
+    "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+    "professions": [
+      "engineer",
+      "founder"
+    ],
+    "tools": [
+      "Fish Audio",
+      "Hugging Face"
+    ]
+  },
+  {
+    "id": "nemotron-3-5-decision",
+    "name": "Nemotron 3.5 Decision",
+    "provider": "NVIDIA",
+    "category": "agent",
+    "summary": "NVIDIA が公開した小さめのAI(80億規模)。文章は作らず、選択肢のうちどれが当てはまるかを確率で返す。問い合わせの振り分けや、AIの操作の安全確認に向く。Hugging Face などで入手でき、条件は配布ページで要確認。",
+    "changeNote": "選択肢を素早く選ぶ公開AI",
+    "kind": "new",
+    "expectationScore": 58,
+    "attentionScore": 45,
+    "date": "2026-12-15T09:00:00Z",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "professions": [
+      "engineer"
+    ],
+    "tools": [
+      "Nemotron",
+      "Hugging Face",
+      "vLLM"
+    ]
+  },
+  {
     "id": "ling-3-3-flash",
     "name": "Ling-3.3-flash",
     "provider": "Ant Group (inclusionAI)",
