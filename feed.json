@@ -1,5 +1,72 @@
 [
   {
+    "id": "github-openfactory",
+    "name": "OpenFactory",
+    "provider": "AgentlyLabs",
+    "category": "other",
+    "summary": "Claude Code や Codex など、すでに契約中のAIコーディングツールを組み合わせる端末用ツール。1つが作り、別のが点検する流れを決められ、各アカウントの使用上限も一覧できる。Node.js が必要。まだ試験段階で、使うのは信頼できるプロジェクトだけに。MIT。",
+    "changeNote": "複数のAI開発ツールをまとめて動かす",
+    "kind": "new",
+    "expectationScore": 64,
+    "attentionScore": 55,
+    "date": "2026-12-24T15:28:49Z",
+    "url": "https://github.com/AgentlyLabs/OpenFactory",
+    "professions": [
+      "engineer",
+      "founder"
+    ],
+    "tools": [
+      "OpenFactory",
+      "Claude Code",
+      "Codex"
+    ]
+  },
+  {
+    "id": "embeddinggemma-biomedicine",
+    "name": "EmbeddingGemma for Biomedicine",
+    "provider": "Google",
+    "category": "dataAnalysis",
+    "summary": "Google が公開した医療向けの小さなAI。医療画像や診療記録の文章を同じ物差しで数値にして、似た症例の検索などに使える。端末内でも動き、患者の情報を外に出さずに済む。使うには公式の利用条件の確認が必要。",
+    "changeNote": "医療画像と文章を探せる公開AI",
+    "kind": "new",
+    "expectationScore": 50,
+    "attentionScore": 40,
+    "date": "2026-12-17T17:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "professions": [
+      "engineer",
+      "student"
+    ],
+    "tools": [
+      "EmbeddingGemma",
+      "Gemma",
+      "Hugging Face",
+      "Ollama"
+    ]
+  },
+  {
+    "id": "sandflow-dust-9b",
+    "name": "Dust 9B",
+    "provider": "Sandflow",
+    "category": "design",
+    "summary": "数枚の画像や一文から、3D の部品を作るプログラムを書く公開AI。出てきたコードは人が数値を直して作り直せる。小型版もある。重みは非営利のみ(CC BY-NC 4.0)で、仕事で使うには条件の確認が必要。性能は会社の自己申告。",
+    "changeNote": "3D部品をコードで作る公開AI",
+    "kind": "new",
+    "expectationScore": 52,
+    "attentionScore": 38,
+    "date": "2026-12-15T09:00:00Z",
+    "url": "https://sandflow.ai/press/dust-9b/",
+    "professions": [
+      "engineer",
+      "designer"
+    ],
+    "tools": [
+      "Dust",
+      "Hugging Face",
+      "Blender"
+    ]
+  },
+  {
     "id": "vapi-sapien",
     "name": "Vapi Sapien",
     "provider": "Vapi",
