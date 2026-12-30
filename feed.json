@@ -1,5 +1,28 @@
 [
   {
+    "id": "github-wet-pixels",
+    "name": "wet-pixels",
+    "provider": "DeadInternetStudios",
+    "category": "other",
+    "summary": "ゲーム用のドット絵を、AIに頼んで作れる道具。Claude Code や Codex から「/pixel」と頼むと、絵や動きのコマ画像を書き出せる。Godot という開発ソフトでは光や天気も付けられる。Python が必要。まだ試作版。MIT。",
+    "changeNote": "ドット絵をAIに頼んで作る道具",
+    "kind": "new",
+    "expectationScore": 62,
+    "attentionScore": 55,
+    "date": "2026-12-30T17:21:59Z",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "professions": [
+      "designer",
+      "engineer"
+    ],
+    "tools": [
+      "wet-pixels",
+      "Claude Code",
+      "Codex",
+      "Godot"
+    ]
+  },
+  {
     "id": "github-openfactory",
     "name": "OpenFactory",
     "provider": "AgentlyLabs",
