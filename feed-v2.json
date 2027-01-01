@@ -1,5 +1,27 @@
 [
   {
+    "id": "qwen-image-3-5",
+    "name": "Qwen-Image-3.5",
+    "provider": "Alibaba",
+    "category": "imageGeneration",
+    "summary": "Alibaba の画像AI。文章から絵を作るだけでなく、指示で何度も直しても、直していない部分が崩れにくいのが特長。参考画像は10枚まで、透明な背景の画像や多言語の文字入れもできる。公開されるのは有料のAPI経由のみで、モデルの中身は非公開。",
+    "changeNote": "100回直しても崩れにくい画像AI",
+    "kind": "new",
+    "expectationScore": 66,
+    "attentionScore": 55,
+    "date": "2026-12-30T09:00:00Z",
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "professions": [
+      "designer",
+      "marketer"
+    ],
+    "tools": [
+      "Qwen-Image",
+      "Qwen",
+      "Alibaba Cloud"
+    ]
+  },
+  {
     "id": "github-wet-pixels",
     "name": "wet-pixels",
     "provider": "DeadInternetStudios",
